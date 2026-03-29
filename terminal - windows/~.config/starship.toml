@@ -1,0 +1,30 @@
+format = """\
+$username\
+$directory\
+$time\
+(\
+    $git_branch\
+    $git_status\
+)\
+(\
+    $python\
+    $conda\
+    $nodejs\
+)\
+$cmd_duration\
+  $character \
+"""
+# Add the modules you need
+
+# Disables the blank line at the start of the prompt
+
+
+add_newline = false
+
+
+
+[directory]
+format = " (fg:directory)[  $path ]($style)[$read_only]($read_only_style)  (fg:directory)"
+truncation_length = 3          # how many trailing dirs to show
+truncation_symbol = "…/"       # symbol for truncated directories
+truncate_to_repo = true         # truncate path relative to git repo root

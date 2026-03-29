@@ -1,0 +1,82 @@
+{
+  "redhat.telemetry.enabled": false,
+  "workbench.colorTheme": "Dark+",
+  "editor.minimap.enabled": false,
+  "debug.javascript.defaultRuntimeExecutable": {
+    "pwa-node": "node"
+  },
+  "emmet.preferences": {
+    "emmet.triggerExpansionOnTab": true,
+    "files.associations": { "*html": "html" }
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "code-runner.saveAllFilesBeforeRun": true,
+  "workbench.settings.applyToAllProfiles": ["editor.inlayHints.enabled"],
+  "inline-parameters.borderRadius": "0.1em",
+  "inline-parameters.fontWeight": "100",
+  "inline-parameters.margin": "0.1em",
+  "inline-parameters.padding": "0.1em 0.1em",
+  "jsannotations.enabled": false,
+  "output.smartScroll.enabled": false,
+  "editor.suggest.showWords": false,
+
+  "editor.occurrencesHighlight": "off",
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "remote.SSH.remotePlatform": {
+    "89.116.23.67": "linux"
+  },
+  // "editor.selectionHighlight": false,
+  //   "editor.matchBrackets":"never"
+
+  //make my profile default
+  // "workbench.startupEditor": "none",
+  // "workbench.colorTheme": "YourThemeName",
+  "workbench.profile": "Ride or die",
+  "prettier.resolveGlobalModules": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.guides.indentation": false,
+  "editor.formatOnSave": true,
+  "prettier.printWidth": 120,
+
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font",
+  "terminal.integrated.fontSize": 12,
+  "[csharp]": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp"
+  },
+  "files.autoSave": "onFocusChange",
+  "workbench.colorCustomizations": {
+    "[Default Dark+]": {
+      "tab.activeBackground": "#505050",
+      "tab.inactiveBackground": "#1d1d1d"
+    }
+  },
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  // CVA instalation
+  "tailwindCSS.classFunctions": ["cva", "cx"],
+  "files.eol": "\n",
+  // "highlight-matching-tag.styles": { "opening": { "name": { "underline": "grey" } } },
+  "highlight-matching-tag.styles": { "opening": { "name": { "underline": "grey" } } },
+  "highlight-matching-tag.highlightFromContent": false,
+
+  "github.copilot.enable": false,
+  "github.copilot.renameSuggestions.triggerAutomatically": false,
+  "github.copilot.editor.enableCodeActions": false,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": false,
+  "github.copilot.chat.edits.suggestRelatedFilesForTests": false,
+  "github.copilot.chat.edits.suggestRelatedFilesFromGitHistory": false,
+  "github.copilot.editor.enableAutoCompletions": false,
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "git.similarityThreshold": 100
+}
+
+// THIS IS RIDE OR DIE PROFILE SETTINGS

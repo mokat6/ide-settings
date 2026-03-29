@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    "letmaik.git-tree-compare",
+    "anseki.vscode-color",
+    "dbaeumer.vscode-eslint",
+    "letmaik.git-tree-compare",
+    "vincaslt.highlight-matching-tag",
+    "unifiedjs.vscode-mdx",
+    "esbenp.prettier-vscode",
+    "ms-vscode-remote.remote-ssh",
+    "bradlc.vscode-tailwindcss",
+    "Gruntfuggly.todo-tree",
+    "dsznajder.es7-react-js-snippets"
+  ]
+}
