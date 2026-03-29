@@ -1,1 +1,1 @@
-@id:vscode.theme-defaults
+My fav theme:   Dark+
